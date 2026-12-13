@@ -1,0 +1,17 @@
+{
+  "name": "AYSU AI",
+  "short_name": "AYSU AI",
+  "description": "Yeni nesil kişisel yapay zekâ asistanın",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08070d",
+  "theme_color": "#08070d",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08070d">
+  <meta name="description" content="AYSU AI - Akıllı kişisel asistanın">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <title>AYSU AI</title>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark"><span></span><span></span><span></span></div>
+        <div><div class="brand-name">AYSU <b>AI</b></div><div class="brand-caption">YOUR INTELLIGENCE SPACE</div></div>
+      </div>
+      <button class="new-chat" id="newChat"><span>＋</span> Yeni sohbet</button>
+      <div class="side-label">ÇALIŞMA ALANI</div>
+      <button class="side-link active"><span>◈</span> Asistan</button>
+      <button class="side-link" id="historyJump"><span>◷</span> Sohbet geçmişi</button>
+      <div class="history-wrap">
+        <div class="side-label">SON SOHBETLER</div>
+        <div id="historyList" class="history-list"><div class="empty-history">Henüz sohbet yok</div></div>
+      </div>
+      <div class="sidebar-bottom">
+        <div class="profile">
+          <div class="avatar">A</div>
+          <div class="profile-info"><b>Misafir</b><small>AYSU AI kullanıcısı</small></div>
+          <span class="online-dot"></span>
+        </div>
+        <div class="version">AYSU AI <span>•</span> 1.0.0</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menüyü aç">☰</button>
+        <div class="top-title"><span class="status-dot"></span> AYSU AI <small>● ÇEVRİMİÇİ ARAYÜZ</small></div>
+        <div class="top-actions">
+          <button class="icon-btn" id="themeInfo" title="Görünüm">◐</button>
+          <button class="upgrade" id="aboutBtn">Hakkında <span>↗</span></button>
+        </div>
+      </header>
+
+      <section class="chat-area" id="chatArea">
+        <div class="welcome" id="welcome">
+          <div class="orb-wrap">
+            <div class="orb-ring ring-one"></div><div class="orb-ring ring-two"></div>
+            <div class="orb"><div class="orb-core"></div><div class="orb-glint"></div></div>
+            <div class="orb-shadow"></div>
+          </div>
+          <div class="eyebrow"><span></span> YENİ NESİL YAPAY ZEKÂ</div>
+          <h1>Merhaba, ben <em>AYSU.</em></h1>
+          <p class="welcome-copy">Fikirlerini keşfetmeye, sorularını yanıtlamaya<br class="desktop-only"> ve işlerini kolaylaştırmaya hazırım.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Bana bugün için verimli bir günlük plan hazırla."><span>✧</span><b>Günümü planla</b><small>Verimli bir başlangıç yap</small><i>↗</i></button>
+            <button class="suggestion" data-prompt="Yaratıcı bir mobil uygulama fikri öner."><span>⌘</span><b>Fikir üret</b><small>Yeni şeyler keşfet</small><i>↗</i></button>
+            <button class="suggestion" data-prompt="Karmaşık bir konuyu basitçe açıkla."><span>⌁</span><b>Bir şey öğren</b><small>Merak ettiğini sor</small><i>↗</i></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+
+      <footer class="composer-area">
+        <div class="composer" id="composer">
+          <input type="file" id="fileInput" accept="image/*" hidden>
+          <button class="attach-btn" id="attachBtn" title="Görsel seç">＋</button>
+          <div class="input-column">
+            <div id="filePreview" class="file-preview" hidden></div>
+            <textarea id="promptInput" rows="1" placeholder="AYSU'ya bir şey sor..." aria-label="Mesajınız"></textarea>
+            <div class="composer-meta"><span><i></i> AYSU hazır</span><span>Enter ↵ gönder</span></div>
+          </div>
+          <button class="mic-btn" id="micBtn" title="Sesle yaz">⌁</button>
+          <button class="send-btn" id="sendBtn" title="Gönder" aria-label="Gönder">↑</button>
+        </div>
+        <div class="disclaimer">AYSU AI hata yapabilir. Önemli bilgileri doğrulamayı unutma.</div>
+      </footer>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <div class="modal-backdrop" id="modal" hidden>
+    <div class="modal">
+      <button class="modal-close" id="closeModal">×</button>
+      <div class="modal-logo">✦</div>
+      <h2>AYSU AI</h2>
+      <p>Yeni nesil kişisel yapay zekâ asistanın.</p>
+      <div class="modal-line"><span>Sürüm</span><b>1.0.0</b></div>
+      <div class="modal-line"><span>Platform</span><b>Web • Android PWA</b></div>
+      <div class="modal-line"><span>Durum</span><b class="green">Arayüz hazır</b></div>
+      <p class="modal-note">Gerçek AI yanıtları için sunucuda API anahtarı yapılandırılmalıdır.</p>
+    </div>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
